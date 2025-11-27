@@ -1,0 +1,151 @@
+.book__card{
+    display: flex;
+    align-items: center;
+    width: max-content;
+    column-gap: 9.5rem;
+    padding: 1.5rem 2rem;
+    color: var(--text-color);
+}
+
+.de__container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.context{
+    line-height: 23px;
+}
+
+.tc{
+    font-size: 19px;
+    color: hsl(29, 16%, 45%);;
+}
+
+.m-b{
+    margin-bottom: 20px;
+}
+
+.para{
+    text-align: justify;
+}
+
+
+
+@media screen and (max-width: 320px) {
+    .container{
+    margin-inline: 1rem;
+    }
+
+    .book__img {
+    width: 200px;
+}
+
+.books__button {
+    font-size: 12px;
+}
+
+.books__container {
+    grid-template-columns: repeat(1, max-content);
+}
+
+.book__card {
+    display: block;
+    column-gap: 2.1rem;
+    padding: 0rem 0rem;
+    padding-right: 0.5rem;
+}
+
+.books__button{
+    font-size: 10px;
+    margin-top: 8px;
+    margin-left: -3px;
+}
+
+.book__title, .tc{
+    font-size: 17px;
+}
+
+.nav__menu{
+    display: none;
+}
+
+}
+
+@media screen and (min-width: 321px) and (max-width:767px){
+    .books__container{
+        grid-template-columns: repeat(1, max-content);
+    }
+
+    .book__card {
+        display: block;
+        column-gap: 2.1rem;
+        padding: 0rem 0rem;
+        padding-right: 0.5rem;
+    }
+
+    .book__img {
+        width: 200px;
+    }
+
+    .book__title, .tc{
+        font-size: 17px;
+    }
+
+    .nav__menu{
+        display: none;
+    }
+    
+}
+
+
+@media screen and (min-width: 576px) and (max-width: 767px){
+    .search__form{
+        width: 500px;
+        margin-inline: auto;
+    }
+
+    .login__form{
+        width: 400px;
+        justify-self: center;
+    }
+
+    .search__close,
+    .login__close{
+        width: max-content;
+        top: 4rem;
+        left: 0;
+        right: 0;
+        margin-inline: auto;
+    }
+
+
+    .join__form{
+        width: 328px;
+        justify-self: center;
+    }
+
+    .footer__data{
+        grid-template-columns: repeat(3, max-content);
+    }
+
+    .nav__menu{
+        display: none;
+    }
+    
+}
+
+@media screen and (min-width: 767px) and (max-width: 1020px){
+    .book__card{
+        column-gap: 5px;
+    }
+
+    .book__img{
+        width: 300px;
+    }
+
+    .nav__menu{
+        display: none;
+    }
+    
+}
